@@ -10,12 +10,13 @@ contains various task implementations for the G1 robot, such as pick and place, 
 from . import h12_velocity
 from . import h12_squat
 from . import h12_stand
+from . import h12_pick_block
 
 
 # export all modules
 __all__ = [
-
         "h12_velocity",
         "h12_squat",
         "h12_stand",
+        "h12_pick_block",
 ]
